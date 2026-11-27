@@ -23,12 +23,19 @@
 
     
   $${\color{#42379F}ㅤㅤaceㅤㅤ \space
+  
     \color{#EEC967}ㅤㅤorㅤㅤ \space
+    
     \color{#FF584F}ㅤㅤ𝙙𝙤𝙢𝙞𝙣𝙞𝙘ㅤㅤ\space
+    
     \color{#EEC967}ㅤㅤ𝟲teen \space
+    
     \color{#42379F}ׅㅤ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ\space
+    
     \color{#FF584F}ׅㅤㅤ h𝙚ㅤ\space
+    
     \color{#EEC967}ׅ ㅤㅤ𝙝𝙞mㅤ\space
+    
     \color{#42379F}ׅ ㅤㅤmascㅤ ݂⠀ 𓈒ֺּׅ⠀ ݂♡ ༷
 ⠀⠀ ⠀⠀⠀ㅤㅤ ◟ ͜ ̣̣̥  აㅤ}$$
 
