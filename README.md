@@ -22,21 +22,14 @@
   \color{#42379F}ׅ ㅤㅤloose.ㅤ"}$$
 
     
-  $${\color{#42379F}ㅤㅤaceㅤㅤ \space
-  
-    \color{#EEC967}ㅤㅤorㅤㅤ \space
-    
-    \color{#FF584F}ㅤㅤ𝙙𝙤𝙢𝙞𝙣𝙞𝙘ㅤㅤ\space
-    
-    \color{#EEC967}ㅤㅤ𝟲teen \space
-    
-    \color{#42379F}ׅㅤ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ\space
-    
-    \color{#FF584F}ׅㅤㅤ h𝙚ㅤ\space
-    
-    \color{#EEC967}ׅ ㅤㅤ𝙝𝙞mㅤ\space
-    
-    \color{#42379F}ׅ ㅤㅤmascㅤ ݂⠀ 𓈒ֺּׅ⠀ ݂♡ ༷
+  $${\color{#42379F}ㅤㅤaceㅤㅤ ㅤㅤ\space
+  \color{#EEC967}ㅤㅤorㅤㅤ ㅤㅤ\space
+  \color{#FF584F}ㅤㅤ𝙙𝙤𝙢𝙞𝙣𝙞𝙘ㅤㅤㅤㅤ\space
+  \color{#EEC967}ㅤㅤ𝟲teen ㅤㅤ\space
+  \color{#42379F}ׅㅤ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤㅤㅤ\space
+  \color{#FF584F}ׅㅤㅤ h𝙚ㅤㅤㅤ\space
+  \color{#EEC967}ׅ ㅤㅤ𝙝𝙞mㅤㅤㅤ\space
+  \color{#42379F}ׅ ㅤㅤmascㅤ ݂⠀ 𓈒ֺּׅ⠀ ݂♡ ༷
 ⠀⠀ ⠀⠀⠀ㅤㅤ ◟ ͜ ̣̣̥  აㅤ}$$
 
 ㅤㅤ[<img src="https://64.media.tumblr.com/5a8838d868a856bc1dd0328e655dd5ce/fe64cce91387b868-c2/s640x960/fae69b789441e158e6a8a9646998616aa4f2d60c.pnj" alt="Alt text" width="150">](https://portgs.straw.page)
