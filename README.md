@@ -14,7 +14,7 @@
 <td align="center">
 <p align="center">
   <p align="center">
-  $${\color{#42379F "ㅤㅤyouㅤ\spaceㅤㅤ
+  $${\color{#42379F} "ㅤㅤyouㅤ\spaceㅤㅤ
   \color{#EEC967}ׅ ㅤㅤbetter \spaceㅤㅤ
   \color{#FF584F}ׅ ㅤㅤcut ㅤㅤ\space
   \color{#42379F}ׅ ㅤㅤthat ㅤ\space
