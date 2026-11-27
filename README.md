@@ -22,13 +22,13 @@
   \color{#42379F}ׅ ㅤㅤloose.ㅤ"}$$
 
     
-  $${\color{#42379F}ㅤㅤaceㅤㅤ ㅤㅤ\space
-  \color{#EEC967}ㅤㅤorㅤㅤ ㅤㅤ\space
-  \color{#FF584F}ㅤㅤ𝙙𝙤𝙢𝙞𝙣𝙞𝙘ㅤㅤㅤㅤ\space
-  \color{#EEC967}ㅤㅤ𝟲teen ㅤㅤ\space
-  \color{#42379F}ׅㅤ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤㅤㅤ\space
-  \color{#FF584F}ׅㅤㅤ h𝙚ㅤㅤㅤ\space
-  \color{#EEC967}ׅ ㅤㅤ𝙝𝙞mㅤㅤㅤ\space
+  $${\color{#42379F}ㅤㅤaceㅤㅤ\space
+  \color{#EEC967}ㅤㅤorㅤㅤ \space
+  \color{#FF584F}ㅤㅤ𝙙𝙤𝙢𝙞𝙣𝙞𝙘ㅤㅤ\space
+  \color{#EEC967}ㅤㅤ𝟲teen \space
+  \color{#42379F}ׅㅤ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ\space
+  \color{#FF584F}ׅㅤㅤ h𝙚ㅤ\space
+  \color{#EEC967}ׅ ㅤㅤ𝙝𝙞mㅤ\space
   \color{#42379F}ׅ ㅤㅤmascㅤ ݂⠀ 𓈒ֺּׅ⠀ ݂♡ ༷
 ⠀⠀ ⠀⠀⠀ㅤㅤ ◟ ͜ ̣̣̥  აㅤ}$$
 
