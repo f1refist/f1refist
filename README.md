@@ -14,23 +14,23 @@
 <td align="center">
 <p align="center">
   <p align="center">
-  $${\color{#0F165F}ׅ "youㅤ\space
-    \color{#EEC967}ׅ better \space
-    \color{#FF584F}ׅ cut \space
-    \color{#0F165F}ׅ that \space
-    \color{#FF584F}ׅ 𝙜𝙞𝙧𝙡 ㅤ\space
-    \color{#0F165F}ׅ loose."}$$
+  $${\color{#42379F "ㅤㅤyouㅤ\spaceㅤㅤ
+    \color{#EEC967}ׅ ㅤㅤbetter \spaceㅤㅤ
+    \color{#FF584F}ׅ ㅤㅤcut ㅤㅤ\space
+    \color{#42379F}ׅ ㅤㅤthat ㅤㅤ\space
+    \color{#FF584F}ׅㅤㅤ 𝙜𝙞𝙧𝙡 ㅤㅤㅤ\space
+    \color{#42379F}ׅ ㅤㅤloose.ㅤㅤ"}$$
 
     
-  $${\color{#0F165F}ace \space
-    \color{#EEC967}or \space
-    \color{#FF584F}𝙙𝙤𝙢𝙞𝙣𝙞𝙘 \space
-    \color{#EEC967}𝟲teen \space
-    \color{#0F165F}ׅㅤ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ\space
-    \color{#FF584F}ׅ h𝙚ㅤ\space
-    \color{#EEC967}ׅ 𝙝𝙞mㅤ\space
-    \color{#0F165F}ׅ mascㅤ ݂⠀ 𓈒ֺּׅ⠀ ݂♡ ༷
-⠀⠀ ⠀⠀⠀ ◟ ͜ ̣̣̥  აㅤ}$$
+  $${\color{#42379F}ㅤㅤaceㅤㅤ \space
+    \color{#EEC967}ㅤㅤorㅤㅤ \space
+    \color{#FF584F}ㅤㅤ𝙙𝙤𝙢𝙞𝙣𝙞𝙘ㅤㅤ\space
+    \color{#EEC967}ㅤㅤ𝟲teen \space
+    \color{#42379F}ׅㅤ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ\space
+    \color{#FF584F}ׅㅤㅤ h𝙚ㅤ\space
+    \color{#EEC967}ׅ ㅤㅤ𝙝𝙞mㅤ\space
+    \color{#42379F}ׅ ㅤㅤmascㅤ ݂⠀ 𓈒ֺּׅ⠀ ݂♡ ༷
+⠀⠀ ⠀⠀⠀ㅤㅤ ◟ ͜ ̣̣̥  აㅤ}$$
 
 <div align="center">
 <details>
