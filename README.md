@@ -47,6 +47,7 @@
 <a href="https://github.com/marvelous-pt" target="_blank">@marvelous-pt</a>
 <a href="https://github.com/pt-everypony" target="_blank">@pt-everypony</a>
 <a href="https://github.com/pt-hall-of-fans" target="_blank">@pt-hall-of-fans</a>
+  <a href="https://github.com/THE-TEMPIST" target="_blank">@THE-TEMPIST</a>
   <br>
 </div>
 
