@@ -1,4 +1,72 @@
-![hey its me its verity](https://64.media.tumblr.com/ab330f4bf550207b78e8afc92b08fd1a/1f9daf6b107a3d85-e9/s1280x1920/54f6f83608bb551201cdb831dada5b8b16c52da8.pnj)
-![hey its me its verity](https://64.media.tumblr.com/a6f4fbd65673e205ef537b9c67efd36e/1f9daf6b107a3d85-5c/s540x810/4d44bf30681c25348563a5e7d5297f24e0dd672f.pnj)
-ㅤㅤㅤㅤ[ʂƚɾαɯραɠҽ](https://portgs.straw.page)ㅤㅤ [αƚα](https://firefist.atabook.org)ㅤㅤ [ɠυɳʂ](https://guns.lol/f1refist)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[pʀŋʂ](https://pronouns.cc/@fire.fist)
-![hey its me its verity](https://64.media.tumblr.com/dcbecc459767ac755833e044751b1568/1f9daf6b107a3d85-2b/s540x810/1f0af690d411ea319162255e9277d584c2856ec9.pnj)
+<div align="center">
+<br>
+  
+<table align="center">
+<caption></caption>
+  
+<tr>
+<td align="center">
+<img src="https://64.media.tumblr.com/e86e66c660770b6bd313f5a920ebc273/fe64cce91387b868-61/s540x810/5ef8c00ada061e5d53a209b881576b62081ffcac.pnj">
+</td>
+</tr>
+  
+<tr>
+<td align="center">
+<p align="center">
+  <p align="center">
+  $${\color{#0F165F}ׅ "youㅤ\space
+    \color{#EEC967}ׅ better \space
+    \color{#FF584F}ׅ cut \space
+    \color{#0F165F}ׅ that \space
+    \color{#FF584F}ׅ 𝙜𝙞𝙧𝙡 ㅤ\space
+    \color{#0F165F}ׅ loose."}$$
+
+    
+  $${\color{#0F165F}ace \space
+    \color{#EEC967}or \space
+    \color{#FF584F}𝙙𝙤𝙢𝙞𝙣𝙞𝙘 \space
+    \color{#EEC967}𝟲teen \space
+    \color{#0F165F}ׅㅤ 𝄂𝄚𝅦𝄚𝄞𝅄ㅤ\space
+    \color{#FF584F}ׅ h𝙚ㅤ\space
+    \color{#EEC967}ׅ 𝙝𝙞mㅤ\space
+    \color{#0F165F}ׅ mascㅤ ݂⠀ 𓈒ֺּׅ⠀ ݂♡ ༷
+⠀⠀ ⠀⠀⠀ ◟ ͜ ̣̣̥  აㅤ}$$
+
+<div align="center">
+<details>
+   <summary>$\color{#FF584F}{\text{rewards}}$</summary>
+<a href="https://github.com/marvelous-pt" target="_blank">@marvelous-pt</a>
+<a href="https://github.com/pt-everypony" target="_blank">@pt-everypony</a>
+<a href="https://github.com/pt-hall-of-fans" target="_blank">@pt-hall-of-fans</a>
+  <br>
+</div>
+
+
+ㅤㅤ[<img src="https://64.media.tumblr.com/5a8838d868a856bc1dd0328e655dd5ce/fe64cce91387b868-c2/s640x960/fae69b789441e158e6a8a9646998616aa4f2d60c.pnj" alt="Alt text" width="150">](https://portgs.straw.page)
+
+ㅤㅤ[<img src="https://64.media.tumblr.com/87931de4a7509dd4f58eb76c05db89be/f2289056e9314015-2e/s640x960/a00032db094259045cdaa4620071d428f4b87db6.pnj" alt="Alt text" width="150">](https://guns.lol/f1refist)
+
+
+
+ㅤㅤ[<img src="https://64.media.tumblr.com/d735549e15f9e15fecc66b510ee427df/fe64cce91387b868-82/s540x810/f9a96c904b180a6fa6ea5a30cd20b1e0fea95f5c.pnj" alt="Alt text" width="150">](https://firefist.atabook.org/)
+
+
+ </p> 
+</p>
+</td>
+</tr>
+</table>
+
+<div align="center">
+<br>
+  
+<table align="center">
+<caption></caption>
+  
+<tr>
+<td align="center">
+<img src="https://64.media.tumblr.com/7a780dcbcf9841d364456febdd77ddb8/fe64cce91387b868-8b/s540x810/670111fda312ff33805d6b3666fc2da7d2bbb2bd.pnj">
+</td>
+</tr>
+  
+</table>
