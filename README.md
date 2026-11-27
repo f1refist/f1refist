@@ -16,9 +16,9 @@
   <p align="center">
   $${\color{#42379F} "ㅤㅤyouㅤ\spaceㅤㅤ
   \color{#EEC967}ׅ ㅤㅤbetter \spaceㅤㅤ
-  \color{#FF584F}ׅ ㅤㅤcut ㅤㅤ\space
-  \color{#42379F}ׅ ㅤㅤthat ㅤ\space
-  \color{#FF584F}ׅㅤㅤ 𝙜𝙞𝙧𝙡 ㅤㅤ\space
+  \color{#FF584F}ׅ ㅤㅤcut \space
+  \color{#42379F}ׅ ㅤㅤthat \space
+  \color{#FF584F}ׅㅤㅤ 𝙜𝙞𝙧𝙡 \space
   \color{#42379F}ׅ ㅤㅤloose.ㅤ"}$$
 
     
