@@ -32,13 +32,7 @@
   \color{#42379F}ׅ ㅤㅤmascㅤ ݂⠀ 𓈒ֺּׅ⠀ ݂♡ ༷
 ⠀⠀ ⠀⠀⠀ㅤㅤ ◟ ͜ ̣̣̥  აㅤ}$$
 
-ㅤㅤ[<img src="https://64.media.tumblr.com/5a8838d868a856bc1dd0328e655dd5ce/fe64cce91387b868-c2/s640x960/fae69b789441e158e6a8a9646998616aa4f2d60c.pnj" alt="Alt text" width="150">](https://portgs.straw.page)
-
-ㅤㅤ[<img src="https://64.media.tumblr.com/87931de4a7509dd4f58eb76c05db89be/f2289056e9314015-2e/s640x960/a00032db094259045cdaa4620071d428f4b87db6.pnj" alt="Alt text" width="150">](https://guns.lol/f1refist)
-
-
-
-ㅤㅤ[<img src="https://64.media.tumblr.com/d735549e15f9e15fecc66b510ee427df/fe64cce91387b868-82/s540x810/f9a96c904b180a6fa6ea5a30cd20b1e0fea95f5c.pnj" alt="Alt text" width="150">](https://firefist.atabook.org/)
+ㅤㅤ[<img src="https://64.media.tumblr.com/5a8838d868a856bc1dd0328e655dd5ce/fe64cce91387b868-c2/s640x960/fae69b789441e158e6a8a9646998616aa4f2d60c.pnj" alt="Alt text" width="150">](https://portgs.straw.page) [<img src="https://64.media.tumblr.com/87931de4a7509dd4f58eb76c05db89be/f2289056e9314015-2e/s640x960/a00032db094259045cdaa4620071d428f4b87db6.pnj" alt="Alt text" width="150">](https://guns.lol/f1refist) [<img src="https://64.media.tumblr.com/d735549e15f9e15fecc66b510ee427df/fe64cce91387b868-82/s540x810/f9a96c904b180a6fa6ea5a30cd20b1e0fea95f5c.pnj" alt="Alt text" width="150">](https://firefist.atabook.org/)
 
 
 <div align="center">
