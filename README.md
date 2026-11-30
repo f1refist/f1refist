@@ -37,7 +37,7 @@
 
 <div align="center">
 <details>
-   <summary>$\color{#FF584F}{\text{rewards}}$</summary>
+   <summary>$\color{#FF584F}{\text{rewards ♡}}$</summary>
 <a href="https://github.com/marvelous-pt" target="_blank">@marvelous-pt</a>
 <a href="https://github.com/pt-everypony" target="_blank">@pt-everypony</a>
 <a href="https://github.com/pt-hall-of-fans" target="_blank">@pt-hall-of-fans</a>
@@ -50,18 +50,4 @@
 </p>
 </td>
 </tr>
-</table>
-
-<div align="center">
-<br>
-  
-<table align="center">
-<caption></caption>
-  
-<tr>
-<td align="center">
-<img src="https://64.media.tumblr.com/7a780dcbcf9841d364456febdd77ddb8/fe64cce91387b868-8b/s540x810/670111fda312ff33805d6b3666fc2da7d2bbb2bd.pnj">
-</td>
-</tr>
-  
 </table>
