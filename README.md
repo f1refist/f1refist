@@ -6,7 +6,7 @@
   
 <tr>
 <td align="center">
-<img src="https://64.media.tumblr.com/e86e66c660770b6bd313f5a920ebc273/fe64cce91387b868-61/s540x810/5ef8c00ada061e5d53a209b881576b62081ffcac.pnj">
+<img src="https://64.media.tumblr.com/e86e66c660770b6bd313f5a920ebc273/fe64cce91387b868-61/s540x810/5ef8c00ada061e5d53a209b881576b62081ffcac.pnj" width=320>
 </td>
 </tr>
   
