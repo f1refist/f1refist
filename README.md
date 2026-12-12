@@ -17,9 +17,11 @@
 <sub> $${\color{#3f256a}acᥱ} \space {\color{#60336f}σr} \space
  {\color{#933f79}dσminic} \space {\color{#b17e86} sixtᥱᥱn} \space
  {\color{#e1d0a0}}$$
-<br>
-<br>
 
+
+<br>
+<br>
+ 
 $${\color{#3f256a}ftɱ} \space {\color{#60336f}hᥱ} \space
  {\color{#933f79}hiɱ} \space
  {\color{#b17e86}iwƈ} \space
