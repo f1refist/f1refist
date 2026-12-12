@@ -48,6 +48,6 @@ $${\color{#3f256a}he} \space {\color{#60336f}him} \space {\color{#933f79}iwc} \s
   
 <br>
 
-<sub> insert info <sub> 
+<sub> poop <sub> 
 
 </details> 
