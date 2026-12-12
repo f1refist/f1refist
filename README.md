@@ -43,7 +43,7 @@ $${\color{#3f256a}he} \space {\color{#60336f}him} \space {\color{#933f79}iwc} \s
 <a href="https://github.com/pt-hall-of-fans" target="_blank">@pt-hall-of-fans</a>
   <a href="https://github.com/THE-TEMPIST" target="_blank">@THE-TEMPIST</a>
 <a href="https://github.com/pt-fandom" target="_blank">@pt-fandom</a>
-<a href="PT-OF-CHRISTMAS" target="_blank">@PT-OF-CHRISTMAS</a>
+<a href="https://github.com/PT-OF-CHRISTMAS" target="_blank">@PT-OF-CHRISTMAS</a>
 <br>
   
 <br>
