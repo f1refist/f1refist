@@ -35,7 +35,6 @@ $${\color{#3f256a}he} \space {\color{#60336f}him} \space {\color{#933f79}iwc} \s
 <sub> $${\color{#3f256a}"not} \space {\color{#60336f}yet} \space {\color{#933f79}corpses} \space {\color{#b17e86}still} \space {\color{#e1d0a0}we} \space 
 {\color{#60336f}rot."}$$<sub>
 <br>
-<br>
 
 <sub> $${\color{#3f256a}mood} \space {\color{#60336f}swings} \space {\color{#933f79}dni} \space {\color{#b17e86} ace} \space {\color{#e1d0a0}jokes}$$ <sub>
 
