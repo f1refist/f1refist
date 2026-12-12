@@ -36,7 +36,7 @@ $${\color{#3f256a}he} \space {\color{#60336f}him} \space {\color{#933f79}iwc} \s
 <br>
 <br>
 
-<sub> $${\color{#3f256a}insert info} \space {\color{#60336f}insert info} \space {\color{#933f79}insert info} \space {\color{#b17e86} insert info} \space {\color{#e1d0a0}insert info}$$ <sub>
+<sub> $${\color{#3f256a}mood} \space {\color{#60336f}swings} \space {\color{#933f79}dni} \space {\color{#b17e86} ace} \space {\color{#e1d0a0}jokes}$$ <sub>
 
 <details>
 <summary><sub> pt awards</sub></summary><a href="https://github.com/marvelous-pt" target="_blank">@marvelous-pt</a>
