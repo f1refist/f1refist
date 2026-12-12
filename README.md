@@ -25,7 +25,7 @@
 $${\color{#3f256a}ftɱ} \space {\color{#60336f}hᥱ} \space
  {\color{#933f79}hiɱ} \space
  {\color{#b17e86}iwƈ} \space
- {\color{#e1d0a0}ʂoutheɑst}$$ <sub>
+ {\color{#e1d0a0}southᥱast}$$ <sub>
 </table>
 
 <br>
