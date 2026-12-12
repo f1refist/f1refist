@@ -23,7 +23,7 @@
 <br>
  
 $${\color{#3f256a}ftɱ} \space {\color{#60336f}hᥱ} \space
- {\color{#933f79}hiɱ} \space
+ {\color{#933f79}him} \space
  {\color{#b17e86}iwƈ} \space
  {\color{#e1d0a0}southᥱast}$$ <sub>
 </table>
@@ -50,9 +50,9 @@ $${\color{#3f256a}rσt."}$$ <sub>
 <br>
 
 <sub> $${\color{#3f256a}filσ} \space {\color{#60336f}bi} \space
- {\color{#933f79}mσσd} \space
- {\color{#b17e86}sɯinɠs} \space
- {\color{#e1d0a0}dŋi} \space
+ {\color{#933f79}mood} \space
+ {\color{#b17e86}swings} \space
+ {\color{#e1d0a0}dni} \space
 {\color{#933f79}acᥱ} \space
 {\color{#60336}dσnut} \space
 {\color{#b17e86}jσkᥱs.} \space$$ <sub>
