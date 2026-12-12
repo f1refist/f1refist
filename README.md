@@ -31,9 +31,8 @@ $${\color{#3f256a}he} \space {\color{#60336f}him} \space {\color{#933f79}iwc} \s
 
 <img align="right" src="https://file.garden/aw08Xdm52apO31hN/image-7b25-gradientmap.pro.png" width="250">
 
-<img src="https://file.garden/aw08Xdm52apO31hN/image-464d-gradientmap.pro.png" width="35" alt="3sword"> 
-<sub> $${\color{#3f256a}"not} \space {\color{#60336f}yet} \space {\color{#933f79}corpses} \space {\color{#b17e86}still} \space {\color{#e1d0a0}we} \space 
-{\color{#60336f}rot."}$$<sub>
+<img src="https://file.garden/aw08Xdm52apO31hN/image-464d-gradientmap.pro.png" width="35" alt="3sword"> <sub> $${\color{#3f256a}"not} \space {\color{#60336f}yet} \space {\color{#933f79}corpses} \space {\color{#b17e86}still} \space {\color{#e1d0a0}we} \space 
+{\color{#60336f}rot."}$$ <sub>
 <br>
 
 <sub> $${\color{#3f256a}mood} \space {\color{#60336f}swings} \space {\color{#933f79}dni} \space {\color{#b17e86} ace} \space {\color{#e1d0a0}jokes}$$ <sub>
