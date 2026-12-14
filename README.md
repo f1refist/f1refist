@@ -13,7 +13,7 @@
 
 <div align="center">
 
-[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://firefist.atabook.org/)ㅤ✧ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄]((https://portgs.straw.page))
+[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://firefist.atabook.org/)ㅤ✧ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://portgs.straw.page)
 <br>
 
 <details>
@@ -26,7 +26,7 @@
 <a href="https://github.com/Knox-Event" target="_blank">@Knox-Event</a>
 <br>
 
-insert info
+thank you ! 
 
 </details>
 
