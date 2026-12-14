@@ -13,7 +13,7 @@
 
 <div align="center">
 
-[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://firefist.atabook.org/)ㅤ✧ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://portgs.straw.page)ㅤ✧[𝐂𝐎𝐌𝐈𝐒𝐒𝐈𝐎𝐍](https://comissiace.straw.page)
+[𝐀𝐓𝐀𝐁𝐎𝐎𝐊](https://firefist.atabook.org/)ㅤ✧ㅤ[𝐒𝐓𝐑𝐀𝐖𝐏𝐀𝐆𝐄](https://portgs.straw.page)
 <br>
 
 <details>
