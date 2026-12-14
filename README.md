@@ -6,9 +6,9 @@
       <td>
         <div align="center">
 
-<sub> ${\color{#654f5b}\textsf{ace}}$ ㅤㅤ ${\color{#654f5b}\textsf{or}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{dominic}}$ </sub>
+<sub> ${\color{#8D9E28}\textsf{ace}}$ ㅤㅤ ${\color{#8D9E28}\textsf{or}}$  ㅤㅤㅤ ${\color{#8D9E28}\textsf{dominic}}$ </sub>
 
-<sub> ${\color{#654f5b}\textsf{6teen}}$ ㅤㅤ ${\color{#654f5b}\textsf{ftm}}$  ㅤㅤㅤ ${\color{#654f5b}\textsf{iwc}}$ </sub>
+<sub> ${\color{#8D9E28}\textsf{6teen}}$ ㅤㅤ ${\color{#8D9E28}\textsf{ftm}}$  ㅤㅤㅤ ${\color{#8D9E28}\textsf{iwc}}$ </sub>
 </table>
 
 <div align="center">
