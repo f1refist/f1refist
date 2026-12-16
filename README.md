@@ -32,3 +32,10 @@ thank you !
 
 <div align="center">
 <img src="https://file.garden/aw08Xdm52apO31hN/image-37f5-gradientmap.pro.png" width="255">
+
+
+
+
+hi im [@firefist](https://github.com/f1refist) the mastermind and the current topic these are my underground workers
+[@xaoxly](https://github.com/xaoxly)
+[c-p3usion](https://github.com/c-p3usion)
